@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT-центр для детей — Расписание и пробное занятие</title>
+    <meta
+      name="description"
+      content="Современный учебный IT-центр для детей 6–16 лет. Онлайн и офлайн занятия по программированию, робототехнике, дизайну и другим направлениям. Удобное расписание и запись на бесплатное пробное занятие."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Основной контейнер сайта -->
+    <div class="page">
+      <!-- Шапка сайта -->
+      <header class="header">
+        <div class="header__inner">
+          <div class="logo">
+            <span class="logo__mark">IT</span>
+            <span class="logo__text">Kids Center</span>
+          </div>
+          <nav class="nav">
+            <a href="#schedule" class="nav__link">Расписание</a>
+            <a href="#journey" class="nav__link">Как учимся</a>
+            <a href="#formats" class="nav__link">Форматы</a>
+            <a href="#reviews" class="nav__link">Отзывы</a>
+            <a href="#trial" class="nav__link nav__link--primary">
+              Бесплатное занятие
+            </a>
+          </nav>
+          <button class="header__burger" aria-label="Меню">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero-блок -->
+      <main class="main">
+        <section class="hero" id="hero">
+          <div class="hero__content" data-reveal="fade-up">
+            <h1 class="hero__title">
+              IT-навыки для детей <span>6–16 лет</span>
+            </h1>
+            <p class="hero__subtitle">
+              Программирование, игры, роботы и дизайн — простым языком и в
+              безопасной среде. Онлайн и офлайн-группы по уровню подготовки.
+            </p>
+            <div class="hero__actions">
+              <a href="#trial" class="btn btn--primary">
+                Записаться на бесплатное занятие
+              </a>
+              <a href="#schedule" class="btn btn--ghost">
+                Смотреть расписание
+              </a>
+            </div>
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <span class="hero__meta-label">Возраст</span>
+                <span class="hero__meta-value">6–16 лет</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-label">Форматы</span>
+                <span class="hero__meta-value">Онлайн / Офлайн</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-label">Пробное</span>
+                <span class="hero__meta-value hero__meta-value--accent">
+                  Бесплатно
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__visual" data-reveal="fade-up" data-reveal-delay="80">
+            <div class="hero-card hero-card--primary">
+              <p class="hero-card__title">Первая игра за 4 занятия</p>
+              <p class="hero-card__text">
+                Ребёнок создаст свою мини-игру и покажет её семье.
+              </p>
+            </div>
+            <div class="hero-card hero-card--secondary">
+              <p class="hero-card__tag">Онлайн / Офлайн</p>
+              <p class="hero-card__text">
+                Маленькие группы до 10 детей, внимание каждому.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Интерактивный календарь занятий -->
+        <section class="section section--light" id="schedule">
+          <div class="section__header" data-reveal="fade-up">
+            <h2 class="section__title">Расписание занятий</h2>
+            <p class="section__subtitle">
+              Выберите формат и возраст ребёнка — мы покажем подходящие группы.
+            </p>
+          </div>
+
+          <!-- Фильтры расписания -->
+          <div class="filters" data-reveal="fade-up" data-reveal-delay="60">
+            <div class="filters__group">
+              <span class="filters__label">Формат</span>
+              <div class="filters__chips" data-filter-group="format">
+                <button class="chip chip--active" data-value="all">
+                  Все
+                </button>
+                <button class="chip" data-value="online">Онлайн</button>
+                <button class="chip" data-value="offline">Офлайн</button>
+              </div>
+            </div>
+            <div class="filters__group">
+              <span class="filters__label">Возраст</span>
+              <div class="filters__chips" data-filter-group="age">
+                <button class="chip chip--active" data-value="all">
+                  Все
+                </button>
+                <button class="chip" data-value="6-9">6–9</button>
+                <button class="chip" data-value="10-13">10–13</button>
+                <button class="chip" data-value="14-16">14–16</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Календарь / список занятий -->
+          <div class="schedule" aria-live="polite">
+            <!-- Занятия будут наполняться и фильтроваться через JS -->
+          </div>
+        </section>
+
+        <!-- Путь ребёнка: как проходит обучение -->
+        <section class="section" id="journey">
+          <div class="section__header" data-reveal="fade-up">
+            <h2 class="section__title">Как проходит обучение</h2>
+            <p class="section__subtitle">
+              Пошаговый путь ребёнка от первого знакомства с IT до собственных
+              проектов.
+            </p>
+          </div>
+          <div class="journey">
+            <div class="journey__step" data-reveal="fade-up">
+              <div class="journey__badge">1</div>
+              <h3 class="journey__title">Знакомство и пробное занятие</h3>
+              <p class="journey__text">
+                Определяем интересы ребёнка и уровень подготовки, даём
+                попробовать формат обучения без оплаты.
+              </p>
+            </div>
+            <div class="journey__step" data-reveal="fade-up" data-reveal-delay="60">
+              <div class="journey__badge">2</div>
+              <h3 class="journey__title">Старт в группе по возрасту</h3>
+              <p class="journey__text">
+                Подбираем группу по возрасту и опыту, знакомим с преподавателем
+                и ребятами, объясняем правила и цели курса.
+              </p>
+            </div>
+            <div class="journey__step" data-reveal="fade-up" data-reveal-delay="120">
+              <div class="journey__badge">3</div>
+              <h3 class="journey__title">Практика на каждом занятии</h3>
+              <p class="journey__text">
+                Меньше теории, больше практики: игрушечные проекты,
+                визуальное программирование, роботы, игры, дизайн.
+              </p>
+            </div>
+            <div class="journey__step" data-reveal="fade-up" data-reveal-delay="180">
+              <div class="journey__badge">4</div>
+              <h3 class="journey__title">Проект и демонстрация</h3>
+              <p class="journey__text">
+                Ребёнок создаёт свой проект и показывает его родителям —
+                презентация помогает закрепить результат и повысить мотивацию.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Форматы обучения -->
+        <section class="section section--light" id="formats">
+          <div class="section__header" data-reveal="fade-up">
+            <h2 class="section__title">Форматы обучения</h2>
+            <p class="section__subtitle">
+              Выберите формат, который подходит вашей семье.
+            </p>
+          </div>
+          <div class="formats">
+            <article class="format-card" data-reveal="fade-up">
+              <h3 class="format-card__title">Онлайн-группы</h3>
+              <p class="format-card__text">
+                Уроки в живом формате в Zoom: ребёнок видит преподавателя и
+                экран, выполняет задания на своём компьютере.
+              </p>
+              <ul class="format-card__list">
+                <li>Занятия 2 раза в неделю по 60–90 минут</li>
+                <li>Записи уроков для повторения</li>
+                <li>Поддержка в чате между занятиями</li>
+              </ul>
+              <p class="format-card__note">Подходит для детей 8–16 лет.</p>
+            </article>
+            <article class="format-card" data-reveal="fade-up" data-reveal-delay="80">
+              <h3 class="format-card__title">Офлайн-студия</h3>
+              <p class="format-card__text">
+                Просторные классы, техника и оборудование — ребёнку не нужен
+                свой ноутбук.
+              </p>
+              <ul class="format-card__list">
+                <li>Маленькие группы до 10 детей</li>
+                <li>Роботы, конструкторы и VR</li>
+                <li>Безопасная и дружелюбная атмосфера</li>
+              </ul>
+              <p class="format-card__note">Подходит для детей 6–14 лет.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Отзывы родителей -->
+        <section class="section" id="reviews">
+          <div class="section__header" data-reveal="fade-up">
+            <h2 class="section__title">Отзывы родителей</h2>
+            <p class="section__subtitle">
+              Короткие истории семей, которые уже с нами.
+            </p>
+          </div>
+          <div class="reviews">
+            <article class="review-card" data-reveal="fade-up">
+              <p class="review-card__text">
+                «Сын ждал каждое занятие как праздник. За месяц собрали первую
+                игру, теперь показывает бабушке и дедушке. Понравилось, что
+                много практики и никакого давления».
+              </p>
+              <p class="review-card__author">Мария, мама Артёма, 9 лет</p>
+            </article>
+            <article class="review-card" data-reveal="fade-up" data-reveal-delay="60">
+              <p class="review-card__text">
+                «У дочки загорелись глаза к математике, когда она увидела, как
+                работает логика в программировании. Формат онлайн оказался очень
+                удобным — не тратим время на дорогу».
+              </p>
+              <p class="review-card__author">Алексей, папа Алины, 12 лет</p>
+            </article>
+            <article class="review-card" data-reveal="fade-up" data-reveal-delay="120">
+              <p class="review-card__text">
+                «Я переживала, что сын будет просто играть, но курсы построены
+                очень грамотно: игра — это результат его труда. Плюс всегда есть
+                обратная связь от преподавателя».
+              </p>
+              <p class="review-card__author">Ольга, мама Ильи, 10 лет</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Бесплатное пробное занятие -->
+        <section class="section section--accent" id="trial">
+          <div class="trial">
+            <div class="trial__info" data-reveal="fade-up">
+              <h2 class="trial__title">Бесплатное пробное занятие</h2>
+              <p class="trial__text">
+                Оставьте заявку — мы подберём подходящую группу по возрасту и
+                интересам ребёнка, расскажем о программах и ответим на вопросы.
+              </p>
+              <ul class="trial__list">
+                <li>Продолжительность 45–60 минут</li>
+                <li>Без обязательств и оплаты</li>
+                <li>Рекомендации по дальнейшему обучению</li>
+              </ul>
+            </div>
+            <form class="form" id="trial-form" novalidate data-reveal="fade-up" data-reveal-delay="80">
+              <!-- Комментарии в форме для читабельности и масштабирования -->
+              <div class="form__row">
+                <label class="form__field">
+                  <span class="form__label">Имя родителя</span>
+                  <input
+                    type="text"
+                    name="parentName"
+                    required
+                    placeholder="Например, Анна"
+                  />
+                  <span class="form__error"></span>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="form__field">
+                  <span class="form__label">Имя ребёнка</span>
+                  <input
+                    type="text"
+                    name="childName"
+                    required
+                    placeholder="Например, Миша"
+                  />
+                  <span class="form__error"></span>
+                </label>
+                <label class="form__field">
+                  <span class="form__label">Возраст ребёнка</span>
+                  <select name="childAge" required>
+                    <option value="">Выберите возраст</option>
+                    <option value="6-9">6–9 лет</option>
+                    <option value="10-13">10–13 лет</option>
+                    <option value="14-16">14–16 лет</option>
+                  </select>
+                  <span class="form__error"></span>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="form__field">
+                  <span class="form__label">Формат обучения</span>
+                  <select name="format" required>
+                    <option value="">Выберите формат</option>
+                    <option value="online">Онлайн</option>
+                    <option value="offline">Офлайн</option>
+                    <option value="any">Пока не решили</option>
+                  </select>
+                  <span class="form__error"></span>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="form__field">
+                  <span class="form__label">Телефон</span>
+                  <input
+                    type="tel"
+                    name="phone"
+                    required
+                    placeholder="+7 (___) ___-__-__"
+                  />
+                  <span class="form__error"></span>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="form__field">
+                  <span class="form__label">Комментарий (по желанию)</span>
+                  <textarea
+                    name="comment"
+                    rows="3"
+                    placeholder="Напишите, что важно учесть: опыт, интересы, особенности ребёнка"
+                  ></textarea>
+                </label>
+              </div>
+              <div class="form__footer">
+                <button type="submit" class="btn btn--primary">
+                  Отправить заявку
+                </button>
+                <p class="form__note">
+                  Нажимая на кнопку, вы соглашаетесь на обработку персональных
+                  данных.
+                </p>
+              </div>
+              <p class="form__success" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+
+        <!-- FAQ для родителей -->
+        <section class="section section--light" id="faq">
+          <div class="section__header" data-reveal="fade-up">
+            <h2 class="section__title">Ответы на частые вопросы</h2>
+            <p class="section__subtitle">
+              Если останутся вопросы — просто оставьте заявку, мы с удовольствием
+              расскажем подробнее.
+            </p>
+          </div>
+          <div class="faq" aria-label="Частые вопросы">
+            <!-- Вопросы будут разворачиваться по клику (JS) -->
+            <div class="faq-item" data-reveal="fade-up">
+              <button class="faq-item__header" type="button">
+                <span class="faq-item__question">
+                  С какого возраста можно начинать обучение?
+                </span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__body">
+                <p>
+                  Мы принимаем детей от 6 лет. Для младших групп используем
+                  визуальное программирование и игровые форматы, постепенно
+                  переходя к более сложным инструментам.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" data-reveal="fade-up" data-reveal-delay="60">
+              <button class="faq-item__header" type="button">
+                <span class="faq-item__question">
+                  Нужен ли ребёнку свой ноутбук?
+                </span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__body">
+                <p>
+                  Для онлайн-занятий нужен компьютер или ноутбук с интернетом.
+                  Для офлайн-групп в студии мы предоставляем всю необходимую
+                  технику.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" data-reveal="fade-up" data-reveal-delay="120">
+              <button class="faq-item__header" type="button">
+                <span class="faq-item__question">
+                  Что, если ребёнку не понравится?
+                </span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__body">
+                <p>
+                  Именно поэтому мы проводим бесплатное пробное занятие. После
+                  него вы сможете принять решение, подходит ли формат именно
+                  вашему ребёнку.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" data-reveal="fade-up" data-reveal-delay="180">
+              <button class="faq-item__header" type="button">
+                <span class="faq-item__question">
+                  Как вы обеспечиваете безопасность в онлайне?
+                </span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__body">
+                <p>
+                  Мы работаем только в защищённых сервисах, даём детям правила
+                  цифровой безопасности, не используем открытые чаты без
+                  модерации и всегда контролируем доступ к материалам.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Подвал сайта -->
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col">
+            <div class="logo">
+              <span class="logo__mark">IT</span>
+              <span class="logo__text">Kids Center</span>
+            </div>
+            <p class="footer__text">
+              Учебный IT-центр для детей 6–16 лет. Помогаем превратить интерес к
+              технологиям в осознанные навыки.
+            </p>
+          </div>
+          <div class="footer__col">
+            <p class="footer__label">Навигация</p>
+            <a href="#schedule" class="footer__link">Расписание</a>
+            <a href="#formats" class="footer__link">Форматы</a>
+            <a href="#reviews" class="footer__link">Отзывы</a>
+            <a href="#faq" class="footer__link">FAQ</a>
+          </div>
+          <div class="footer__col">
+            <p class="footer__label">Контакты</p>
+            <p class="footer__text">Телефон: +7 (999) 123-45-67</p>
+            <p class="footer__text">Почта: hello@it-kids-center.ru</p>
+            <p class="footer__text footer__text--small">
+              © <span id="year"></span> IT Kids Center
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
